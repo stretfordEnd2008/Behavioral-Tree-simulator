@@ -1,2 +1,3 @@
-# Behavioral-Tree-simulator
-Java SE 21 CLI simulation of Kara ladybugs driven by Mermaid-syntax Behavior Trees. Built for KIT Programming (SS 2025)
+# Programmieraufgabe - Repository Vorlage
+Im Verzeichnis src/ sind alle Quelltextdateien und Pakete abzulegen.
+Elemente außerhalb des src/ Verzeichnisses werden nicht kompiliert und folglich nicht berücksichtigt.
